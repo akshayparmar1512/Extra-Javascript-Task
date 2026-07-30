@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(to right, #141E30, #243B55);
+}
+
+input {
+    padding: 8px;
+    font-size: 16px;
+    background-color: #7c90a0;
+    border: 0.8px solid #3a7bd5;
+    color: aliceblue;
+    margin: 8px;
+}
+
+#start-btn {
+    padding: 8px;
+    font-size: 16px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+
+.box {
+    height: 100px;
+    width: 100px
+}
+
+.name {
+    height: 40px;
+    width: 220px;
+    border: 1px solid red;
+}
+
+.players {
+    display: flex;
+    gap: 20px;
+}
