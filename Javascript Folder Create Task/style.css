@@ -1,0 +1,35 @@
+.side-container {
+    height: 100vh;
+    width: 400px;
+    padding: 5px;
+    border: 1px solid black;
+    background-color: gray;
+}
+
+ul {
+    list-style-type: none;
+    padding: 10px;
+}
+
+.folderrow {
+    display: flex;
+}
+
+.expandbtn {
+    display: none;
+}
+
+.actions {
+    display: none;
+    gap: 8px;
+}
+
+
+.folderrow:hover .actions {
+    display: flex;
+}
+
+.addbtn {
+    display: block;
+    margin: 0 auto;
+}
